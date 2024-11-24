@@ -1,4 +1,4 @@
-Welcome to the WiiU-NUSPY wiki!
+Welcome to the NUSPY wiki!
 
 **Nuspy** is a Python based Wii U software/game/update/dlc downloader for archival purposes only.
 
